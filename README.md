@@ -1,6 +1,6 @@
 <picture><img src="./board.svg" width="100%" alt="Sagar Attri, Full Stack Developer. Running: full stack projects. Boarding: DSA with C++. Exploring: AI/ML and cybersecurity."></picture>
 
-<a href="https://www.sagarattri.me/"><img src="./portfolio.svg" width="100%" alt="Visit my portfolio website"></a>
+<a href="https://www.sagarattri.me/" target="_blank" rel="noopener noreferrer"><img src="./portfolio.svg" width="100%" alt="Visit my portfolio website"></a>
 
 I get an idea, try to build it, and keep fixing things until it works.
 
@@ -10,7 +10,7 @@ I get an idea, try to build it, and keep fixing things until it works.
 
 ## Tickets to my projects
 
-<a href="https://gametrade-auth.web.app/index.html#"><img src="./swapkro.svg" width="100%" alt="SWAPkro, a gaming account marketplace"></a>
+<a href="https://gametrade-auth.web.app/index.html#" target="_blank" rel="noopener noreferrer"><img src="./swapkro.svg" width="100%" alt="SWAPkro, a gaming account marketplace"></a>
 
 <p>
 <picture><img src="./chat.svg" width="49%" alt="Anonymous Chat"></picture>
@@ -22,7 +22,7 @@ I get an idea, try to build it, and keep fixing things until it works.
 <picture><img src="./contact.svg" width="100%" alt="Help desk: want to talk or build something?"></picture>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/sagarattri/"><img src="./linkedin.svg" width="32%" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/sagar_attri/"><img src="./leetcode.svg" width="32%" alt="LeetCode"></a>
-<a href="mailto:official.attri07@gmail.com"><img src="./email.svg" width="32%" alt="Email"></a>
+<a href="https://www.linkedin.com/in/sagarattri/" target="_blank" rel="noopener noreferrer"><img src="./linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/sagar_attri/" target="_blank" rel="noopener noreferrer"><img src="./leetcode.svg" width="32%" alt="LeetCode"></a>
+<a href="mailto:official.attri07@gmail.com" target="_blank" rel="noopener noreferrer"><img src="./email.svg" width="32%" alt="Email"></a>
 </p>
